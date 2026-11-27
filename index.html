@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Flip: Arena</title>
+<style>html,body{margin:0;height:100%;background:#1F1233;color:#F2C14E;font:18px/1.4 Georgia,serif}
+body{display:flex;align-items:center;justify-content:center}</style>
+<script>
+/* Flip: Arena'nın değişmeyen giriş adresi: oyunun o anki adresine gönderir. Telegram'dan gelene Telegram sürümü (#tgWebAppData
+   korunur), öbürlerine web sürümü. Ev sunucusu (sunucu/yayin/giris.py) adres değişince bu dosyayı yeniler. */
+var A="https://arrow-des-mines-plans.trycloudflare.com", tg=/[#&?]tgWebApp/.test(location.hash+location.search);
+location.replace(A+(tg?"/tg/":"/")+location.search+location.hash);
+</script>
+</head>
+<body><p>Flip: Arena…</p><noscript><p><a href="https://arrow-des-mines-plans.trycloudflare.com/">Flip: Arena</a></p></noscript></body>
+</html>
