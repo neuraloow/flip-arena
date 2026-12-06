@@ -13,10 +13,10 @@ a{color:#F2C14E} code{background:#2D1D45;padding:1px 5px;border-radius:4px} li{m
 </head>
 <body><main>
 <h1>Privacy policy — Flip: Arena</h1>
-<p>Last updated: 28 November 2026</p>
+<p>Last updated: 6 December 2026</p>
 <p>Flip: Arena is a coin-flip game that runs in Telegram (as a Mini App), in the browser and on Android; if you sign in it also has online parts such as leaderboards, guilds, duels and a market. This text explains what data the game handles and how.</p>
 <h2>Data collected</h2>
-<p>If you don't sign in and don't watch ads, the game collects no personal data and sends no game data to any server. It uses no analytics, tracking pixels or cookies. Signing in and ads are optional; what is kept and when is listed under "Account and leaderboards" and "Rewarded ads".</p>
+<p>If you don't sign in and don't watch ads, the game collects no personal data. It uses no tracking pixels or cookies and no third-party analytics. The only thing it sends is the counts described under "Anonymous first-minute counts" below, which are not linked to anyone. Signing in and ads are optional; what is kept and when is listed under "Account and leaderboards" and "Rewarded ads".</p>
 <h2>Stored on your device</h2>
 <ul><li>
 <b>Progress:</b> rank, coin collection, city, the current run and settings are stored only in your browser's local storage (<code>localStorage</code>) on your device. Clearing your browser data deletes your progress.
@@ -35,6 +35,17 @@ a{color:#F2C14E} code{background:#2D1D45;padding:1px 5px;border-radius:4px} li{m
 <p>The fonts (Cinzel, EB Garamond, Kufam, Amiri, Noto Serif TC) are built into the game, so opening it sends no request to any other site.</p>
 <p>When online, the game sends one short request (HTTP HEAD) to the address it was opened from, only to read the time in the reply. It carries no game data; the server hosting that address sees your IP address, as it does on every page load.</p>
 <p>If you play through a publishing platform (for example itch.io or Telegram), that platform's own privacy policy also applies.</p>
+<h2>Anonymous first-minute counts</h2>
+<p>To improve the first minutes of the game, the game sends an anonymous count to the developer's server the first time this device reaches a step. The steps are: opening the game, finishing the tutorial, the first flip, the first collect, reaching the second floor, finishing the first and the third campaign, and coming back on a later day and after seven days. Each step is sent at most once per device, and only people playing on this device for the first time are counted.</p>
+<ul><li>
+<b>Sent:</b> the step's name, where the game was opened (Telegram, web, itch.io or the phone app) and the day the game was first opened on this device. No ID, account, nickname, language, device or browser details are sent.
+</li><li>
+<b>Kept:</b> only totals (for example "of the people who first opened the game on itch.io on 6 December, 12 made a first flip"). Requests are not logged one by one, and IP addresses are not stored. To stop the counts being inflated, the server keeps the IP address in memory for at most 10 minutes.
+</li><li>
+<b>itch.io version:</b> to learn the server's current address it reads the game's entry page on GitHub Pages; GitHub sees your IP address for that request, as it does on every page load.
+</li><li>
+<b>Turning it off:</b> use the "Turn anonymous counts off" button on Stats → Privacy. If your browser sends a Global Privacy Control signal, the game never sends these counts. Versions without a server (for example one opened from a file) send nothing.
+</li></ul>
 <h2>Account and leaderboards</h2>
 <p>Signing in is optional; the whole game plays without it. If you sign in:</p>
 <ul><li>
